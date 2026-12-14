@@ -1,32 +1,73 @@
-![logo](https://github.com/Jasheen8/Jasheen8/blob/main/Github1.jpg)
-<h1 align="center">Hi 👋, I'm Jasheen Ansari</h1>
-<h3 align="center">A passionate Full Stack & MERN Developer from India</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jasheen8&label=Profile%20views&color=0e75b6&style=flat" alt="jasheen8" /> </p>
+<!-- Replace jasheen8 and the sample text throughout this file. -->
 
-- 🔭 I’m currently working on **AI-powered Collection & Risk Prediction System**
+<a href="https://github.com/jasheen8">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+YOUR_NAME+%F0%9F%91%8B;YOUR_ROLE+%7C+YOUR_MAIN_INTEREST;Learning%2C+building%2C+and+growing+%E2%9C%A8" alt="Animated introduction" />
+</a>
 
-- 🌱 I’m currently learning **DSA, System Design, Next.js & AI Integration**
-
-- 👯 I’m looking to collaborate on **Open Source MERN & AI Projects**
-
-- 💬 Ask me about **React, Node.js, MongoDB, GSAP & Full Stack Development**
-
-- 📫 How to reach me **jasheenansari8@gmail.com**
-
-- ⚡ Fun fact **I turn coffee ☕ into code 💻**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p>
+  <a href="https://github.com/jasheen8?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-a78bfa?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<img align="right" alt="coding" width="400" src="https://images.steamusercontent.com/ugc/1631947648964785474/81CBA15178466DD47195A239232202E78987B714/?imw=637&imh=358&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true">
- 
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/angularjs/angularjs-original-wordmark.svg" alt="angularjs" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://vuejs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vuejs/vuejs-original-wordmark.svg" alt="vuejs" width="40" height="40"/> </a> </p>
+<img src="https://komarev.com/ghpvc/?username=jasheen8&style=flat&color=a78bfa&label=PROFILE+VIEWS" alt="Profile views" />
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jasheen8&show_icons=true&locale=en&layout=compact" alt="jasheen8" /></p>
+</div>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jasheen8&show_icons=true&locale=en" alt="jasheen8" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=jasheen8&" alt="jasheen8" /></p>
+## A little about me ✦
+
+Hey! I'm **YOUR_NAME**, a **YOUR_ROLE** interested in **YOUR_INTERESTS**. I enjoy turning ideas into useful projects, learning by building, and improving a little with every commit.
+
+- 🌱 **Currently learning:** `YOUR_CURRENT_SKILL`
+- 🛠️ **Working on:** [YOUR_PROJECT](https://github.com/jasheen8/YOUR_PROJECT_REPOSITORY)
+- 💡 **Interested in:** `YOUR_INTEREST_1` · `YOUR_INTEREST_2` · `YOUR_INTEREST_3`
+- 🎯 **2027 goal:** Build and share projects that solve real problems
+- 💬 **Ask me about:** `YOUR_TOPIC`
+
+> “Small steps, consistent progress.”
+
+## My toolbox 🧰
+
+<!-- Keep only tools/languages you actually use. Icon names are documented at skillicons.dev. -->
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&perline=7" alt="Tools and technologies" />
+</div>
+
+## Things I'm building 🚀
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>✧ Project One</h3>
+      <p>A short, clear description of what this project does and why you made it.</p>
+      <p><a href="https://github.com/jasheen8/YOUR_PROJECT_ONE">View project ↗</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>✧ Project Two</h3>
+      <p>Describe another project, the tools you used, or something you learned.</p>
+      <p><a href="https://github.com/jasheen8/YOUR_PROJECT_TWO">View project ↗</a></p>
+    </td>
+  </tr>
+</table>
+
+## GitHub at a glance 📊
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jasheen8&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasheen8&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" />
+</div>
+
+<!-- Optional activity graph; remove this section if the external service does not load. -->
+<div align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jasheen8&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
+</div>
+
+---
+
+<div align="center">
+  <sub>Made with curiosity, creativity, and a little bit of ☕ · <a href="https://github.com/jasheen8">@jasheen8</a></sub>
+</div>
