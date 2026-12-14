@@ -1,73 +1,73 @@
 <div align="center">
 
-<!-- Replace jasheen8 and the sample text throughout this file. -->
+# JASHEEN ANSARI
 
-<a href="https://github.com/jasheen8">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=2800&pause=900&color=A78BFA&center=true&vCenter=true&width=850&lines=Hi%2C+I'm+YOUR_NAME+%F0%9F%91%8B;YOUR_ROLE+%7C+YOUR_MAIN_INTEREST;Learning%2C+building%2C+and+growing+%E2%9C%A8" alt="Animated introduction" />
-</a>
+**FULL-STACK WEB DEVELOPER · MERN · INTERACTIVE UI**
 
-<p>
-  <a href="https://github.com/jasheen8?tab=repositories"><img src="https://img.shields.io/badge/Projects-Explore-a78bfa?style=for-the-badge&logo=github&logoColor=white" alt="Projects" /></a>
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:YOUR_EMAIL@example.com"><img src="https://img.shields.io/badge/Email-Say%20hello-0d1117?style=for-the-badge&logo=gmail&logoColor=a78bfa" alt="Email" /></a>
-</p>
+I build thoughtful web experiences with clean interfaces, useful functionality, and details that feel good to use.
 
-<img src="https://komarev.com/ghpvc/?username=jasheen8&style=flat&color=a78bfa&label=PROFILE+VIEWS" alt="Profile views" />
+[![GitHub](https://img.shields.io/badge/GitHub-Jasheen8-111111?style=flat-square&logo=github&logoColor=white)](https://github.com/Jasheen8)
+[![Email](https://img.shields.io/badge/Email-Get%20in%20touch-111111?style=flat-square&logo=gmail&logoColor=white)](mailto:jasheenansari8@gmail.com)
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=14&duration=3200&pause=900&color=FFFFFF&center=true&vCenter=true&width=620&height=42&background=111111&lines=Full-stack+web+developer;MERN+stack+%7C+interactive+UI;Exploring+AI-powered+products" alt="Full-stack web developer | MERN stack | interactive UI | Exploring AI-powered products" />
 
 </div>
 
 ---
 
-## A little about me ✦
+## 01 / ABOUT
 
-Hey! I'm **YOUR_NAME**, a **YOUR_ROLE** interested in **YOUR_INTERESTS**. I enjoy turning ideas into useful projects, learning by building, and improving a little with every commit.
+Hey, I'm **Jasheen** — a web developer from India who enjoys turning ideas into responsive, practical web products. I like working across the stack, from shaping a clear user interface to connecting it with a useful backend.
 
-- 🌱 **Currently learning:** `YOUR_CURRENT_SKILL`
-- 🛠️ **Working on:** [YOUR_PROJECT](https://github.com/jasheen8/YOUR_PROJECT_REPOSITORY)
-- 💡 **Interested in:** `YOUR_INTEREST_1` · `YOUR_INTEREST_2` · `YOUR_INTEREST_3`
-- 🎯 **2027 goal:** Build and share projects that solve real problems
-- 💬 **Ask me about:** `YOUR_TOPIC`
+- **Building:** an AI-powered Collection & Risk Prediction System
+- **Learning:** data structures and algorithms, system design, Next.js, and AI integration
+- **Interested in:** full-stack development, polished interactions, and real-world problem solving
+- **Collaboration:** open-source, MERN, and AI-focused projects
 
-> “Small steps, consistent progress.”
+## 02 / TOOLBOX
 
-## My toolbox 🧰
+**Frontend**  
+![HTML5](https://img.shields.io/badge/HTML5-111111?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-111111?style=flat-square&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
+![React](https://img.shields.io/badge/React-111111?style=flat-square&logo=react&logoColor=white)
+![GSAP](https://img.shields.io/badge/GSAP-111111?style=flat-square&logo=greensock&logoColor=white)
 
-<!-- Keep only tools/languages you actually use. Icon names are documented at skillicons.dev. -->
+**Backend & data**  
+![Node.js](https://img.shields.io/badge/Node.js-111111?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express.js](https://img.shields.io/badge/Express.js-111111?style=flat-square&logo=express&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=flat-square&logo=mongodb&logoColor=white)
+
+**Workflow & currently exploring**  
+![Git](https://img.shields.io/badge/Git-111111?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-111111?style=flat-square&logo=github&logoColor=white)
+![Next.js](https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white)
+
+## 03 / CURRENT BUILD
+
+### AI-powered Collection & Risk Prediction System
+
+Exploring how AI can support collection workflows and risk prediction. I'm continuing to develop my skills in full-stack architecture and practical AI integration through this work.
+
+[Explore my repositories →](https://github.com/Jasheen8?tab=repositories)
+
+## 04 / GITHUB SIGNALS
+
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&perline=7" alt="Tools and technologies" />
-</div>
 
-## Things I'm building 🚀
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Jasheen8&show_icons=true&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=DDDDDD&icon_color=FFFFFF&rank_icon=github" alt="Jasheen's GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jasheen8&layout=compact&hide_border=true&bg_color=0D0D0D&title_color=FFFFFF&text_color=DDDDDD&langs_count=6" alt="Jasheen's most-used languages" />
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>✧ Project One</h3>
-      <p>A short, clear description of what this project does and why you made it.</p>
-      <p><a href="https://github.com/jasheen8/YOUR_PROJECT_ONE">View project ↗</a></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>✧ Project Two</h3>
-      <p>Describe another project, the tools you used, or something you learned.</p>
-      <p><a href="https://github.com/jasheen8/YOUR_PROJECT_TWO">View project ↗</a></p>
-    </td>
-  </tr>
-</table>
-
-## GitHub at a glance 📊
-
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jasheen8&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jasheen8&layout=compact&theme=tokyonight&hide_border=true" alt="Most-used languages" />
-</div>
-
-<!-- Optional activity graph; remove this section if the external service does not load. -->
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jasheen8&theme=tokyo-night&hide_border=true" alt="GitHub contribution activity graph" />
 </div>
 
 ---
 
 <div align="center">
-  <sub>Made with curiosity, creativity, and a little bit of ☕ · <a href="https://github.com/jasheen8">@jasheen8</a></sub>
+
+**Build with intention. Learn in public. Keep improving.**
+
+[GitHub](https://github.com/Jasheen8) · [Email](mailto:jasheenansari8@gmail.com)
+
+<sub>Made with Markdown and a little monochrome.</sub>
+
 </div>
